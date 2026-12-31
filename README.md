@@ -11,9 +11,10 @@ One page, made to open with a tap of my NFC card, with who I am, what I built an
 ## Features
 
 - A card that flips to show my contacts
-- A page for each project
+- A page for each project, with swipeable screenshots that follow the chosen language
 - Work, education and skills
-- A short booking form for WhatsApp or email
+- A short request form: pick a service and leave a phone or email
+- All projects in one window, with filters
 
 ## How it works
 
@@ -32,8 +33,8 @@ flowchart LR
 <td width="50%" align="center"><img src="images/port2.jpg" alt="Dark mode"><br><sub>Dark mode</sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="images/port3.jpg" alt="Projects"><br><sub>Projects</sub></td>
-<td width="50%" align="center"><img src="images/port4.jpg" alt="Work experience"><br><sub>Work experience</sub></td>
+<td width="50%" align="center"><img src="images/port3.jpg" alt="Projects"><br><sub>All projects</sub></td>
+<td width="50%" align="center"><img src="images/port4.jpg" alt="Request form"><br><sub>Request form</sub></td>
 </tr>
 </table>
 
